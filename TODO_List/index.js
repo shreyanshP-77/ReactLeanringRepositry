@@ -11,7 +11,7 @@ function renderItem(){
         
         //Div containing text and button 
         const container = document.createElement("div");
-        container.style.marginBottom = "10px";
+        container.style.marginBottom = "20px";
         
         //Text containt
         const text = document.createElement("p");

@@ -2,7 +2,7 @@ let secondsElapsed=0;
 let interval = null;
 const time=document.getElementById("time");
 
-//Maintains 00:00 formate 
+//Maintains 00:00 formated
 function padStart(value){
     return String(value).padStart(2,"0");
 }
